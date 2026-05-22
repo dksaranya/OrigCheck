@@ -1,0 +1,38 @@
+# HTTP fetch (bypass bot blocks)
+curl_cffi>=0.6.0
+
+# Web scraping
+playwright>=1.42.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+requests>=2.31.0
+
+# Database
+sqlalchemy>=2.0.0
+chromadb>=0.4.22
+
+# ML / Embeddings
+sentence-transformers>=2.5.0
+transformers>=4.38.0
+torch>=2.2.0
+Pillow>=10.2.0
+numpy>=1.26.0
+
+# OCR (optional — for MRP extraction from images)
+pytesseract>=0.3.10
+
+# LLM
+groq>=0.11.0
+
+# API & UI
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Config & scheduling
+pydantic-settings>=2.1.0
+pyyaml>=6.0.1
+apscheduler>=3.10.4
+python-dotenv>=1.0.0
+
+# Dev
+httpx>=0.26.0

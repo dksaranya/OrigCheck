@@ -1,0 +1,94 @@
+# E-commerce platform definitions — scraper class, search URL template, category affinity.
+
+platforms:
+  amazon:
+    display_name: "Amazon India"
+    base_url: "https://www.amazon.in"
+    search_url: "https://www.amazon.in/s?k={query}"
+    scraper_class: "AmazonScraper"
+    type: ecommerce
+    categories: [beauty, clothing, footwear, accessories, electronics, outdoor, sports]
+    rate_limit_seconds: 3
+    requires_js: true
+
+  flipkart:
+    display_name: "Flipkart"
+    base_url: "https://www.flipkart.com"
+    search_url: "https://www.flipkart.com/search?q={query}"
+    scraper_class: "FlipkartScraper"
+    type: ecommerce
+    categories: [beauty, clothing, footwear, accessories, electronics, outdoor, sports]
+    rate_limit_seconds: 3
+    requires_js: true
+
+  nykaa:
+    display_name: "Nykaa"
+    base_url: "https://www.nykaa.com"
+    search_url: "https://www.nykaa.com/search/result/?q={query}"
+    scraper_class: "NykaaScraper"
+    type: ecommerce
+    categories: [beauty]
+    rate_limit_seconds: 4
+    requires_js: true
+    has_ingredients: true
+
+  meesho:
+    display_name: "Meesho"
+    base_url: "https://www.meesho.com"
+    search_url: "https://www.meesho.com/search?q={query}"
+    scraper_class: "MeeshoScraper"
+    type: ecommerce
+    categories: [beauty, clothing, accessories]
+    rate_limit_seconds: 5
+    requires_js: true
+    difficulty: hard
+
+  myntra:
+    display_name: "Myntra"
+    base_url: "https://www.myntra.com"
+    search_url: "https://www.myntra.com/search?q={query}"
+    scraper_class: "MyntraScraper"
+    type: ecommerce
+    categories: [clothing, footwear, accessories, sports, outdoor]
+    rate_limit_seconds: 3
+    requires_js: true
+
+  ajio:
+    display_name: "AJIO"
+    base_url: "https://www.ajio.com"
+    search_url: "https://www.ajio.com/search/?text={query}"
+    scraper_class: "AjioScraper"
+    type: ecommerce
+    categories: [clothing, footwear, accessories, sports]
+    rate_limit_seconds: 3
+    requires_js: true
+
+  snapdeal:
+    display_name: "Snapdeal"
+    base_url: "https://www.snapdeal.com"
+    search_url: "https://www.snapdeal.com/search?keyword={query}"
+    scraper_class: "SnapdealScraper"
+    type: ecommerce
+    categories: [footwear, accessories, electronics, outdoor]
+    rate_limit_seconds: 4
+    requires_js: true
+
+  tatacliq:
+    display_name: "Tata CLiQ"
+    base_url: "https://www.tatacliq.com"
+    search_url: "https://www.tatacliq.com/search/?searchText={query}"
+    scraper_class: "TataCliqScraper"
+    type: ecommerce
+    categories: [beauty, clothing, footwear, electronics, sports]
+    rate_limit_seconds: 3
+    requires_js: true
+
+  jiomart:
+    display_name: "JioMart"
+    base_url: "https://www.jiomart.com"
+    search_url: "https://www.jiomart.com/search/{query}"
+    scraper_class: "JioMartScraper"
+    type: ecommerce
+    categories: [beauty, electronics]
+    rate_limit_seconds: 4
+    requires_js: true

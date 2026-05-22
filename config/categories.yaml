@@ -1,0 +1,187 @@
+# Product categories — drives which platforms and brands are scraped per search.
+# When a user searches, we detect or accept a category and only hit relevant sources.
+
+categories:
+  beauty:
+    display_name: "Beauty & Personal Care"
+    description: "Skincare, makeup, haircare, fragrances, and personal hygiene"
+    subcategories:
+      - skincare
+      - makeup
+      - haircare
+      - fragrance
+      - bath_body
+      - mens_grooming
+    platforms:
+      - nykaa
+      - amazon
+      - flipkart
+      - meesho
+      - tatacliq
+      - jiomart
+    keywords:
+      - sunscreen
+      - moisturizer
+      - serum
+      - lipstick
+      - shampoo
+      - face wash
+      - cream
+      - lotion
+      - perfume
+      - deodorant
+      - makeup
+      - skincare
+
+  clothing:
+    display_name: "Clothing & Apparel"
+    description: "Tops, bottoms, ethnic wear, innerwear, and seasonal apparel"
+    subcategories:
+      - tops
+      - bottoms
+      - ethnic
+      - innerwear
+      - winterwear
+      - sportswear
+      - kids
+    platforms:
+      - myntra
+      - ajio
+      - amazon
+      - flipkart
+      - meesho
+      - tatacliq
+    keywords:
+      - shirt
+      - t-shirt
+      - jeans
+      - dress
+      - kurta
+      - jacket
+      - hoodie
+      - saree
+      - trousers
+      - apparel
+
+  footwear:
+    display_name: "Footwear"
+    description: "Sneakers, sandals, formal shoes, sports shoes, and slippers"
+    subcategories:
+      - sneakers
+      - sports_shoes
+      - formal
+      - sandals
+      - slippers
+      - boots
+    platforms:
+      - myntra
+      - ajio
+      - amazon
+      - flipkart
+      - tatacliq
+      - snapdeal
+    keywords:
+      - shoes
+      - sneakers
+      - sandals
+      - slippers
+      - boots
+      - footwear
+      - running shoes
+
+  accessories:
+    display_name: "Accessories"
+    description: "Bags, wallets, belts, watches, sunglasses, and fashion accessories"
+    subcategories:
+      - bags
+      - wallets
+      - belts
+      - watches
+      - sunglasses
+      - jewellery
+      - caps
+    platforms:
+      - myntra
+      - ajio
+      - amazon
+      - flipkart
+      - snapdeal
+      - meesho
+    keywords:
+      - bag
+      - wallet
+      - belt
+      - watch
+      - sunglasses
+      - backpack
+      - handbag
+      - cap
+
+  electronics:
+    display_name: "Electronics & Audio"
+    description: "Earbuds, headphones, speakers, smartwatches, and wearables"
+    subcategories:
+      - audio
+      - wearables
+      - mobile_accessories
+      - smart_home
+    platforms:
+      - amazon
+      - flipkart
+      - snapdeal
+      - jiomart
+      - tatacliq
+    keywords:
+      - earbuds
+      - headphones
+      - speaker
+      - smartwatch
+      - neckband
+      - charger
+      - power bank
+      - bluetooth
+
+  outdoor:
+    display_name: "Outdoor & Adventure"
+    description: "Backpacks, trekking gear, outdoor apparel, and adventure equipment"
+    subcategories:
+      - backpacks
+      - trekking
+      - outdoor_apparel
+      - camping
+    platforms:
+      - amazon
+      - flipkart
+      - myntra
+      - snapdeal
+    keywords:
+      - backpack
+      - trekking
+      - outdoor
+      - camping
+      - hiking
+      - rucksack
+      - adventure
+
+  sports:
+    display_name: "Sports & Fitness"
+    description: "Athletic wear, sports shoes, gym equipment, and sports accessories"
+    subcategories:
+      - athletic_wear
+      - sports_shoes
+      - gym_equipment
+      - sports_accessories
+    platforms:
+      - myntra
+      - ajio
+      - amazon
+      - flipkart
+      - tatacliq
+    keywords:
+      - sports
+      - gym
+      - fitness
+      - running
+      - training
+      - athletic
+      - workout

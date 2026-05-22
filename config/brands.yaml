@@ -1,0 +1,249 @@
+# Brand official sites — source of truth for authentic product profiles.
+# Each brand belongs to one or more categories; search only scrapes relevant brands.
+
+brands:
+  # ── Beauty ──────────────────────────────────────────────────────────────
+  neutrogena:
+    display_name: "Neutrogena"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://www.neutrogena.in"
+    search_path: "/search?q={query}"
+    scraper_class: "NeutrogenaScraper"
+    price_range_inr: [199, 2500]
+    mrp_tolerance_pct: 15
+
+  loreal:
+    display_name: "L'Oreal Paris"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://www.lorealparis.co.in"
+    search_path: "/search?q={query}"
+    scraper_class: "LorealScraper"
+    price_range_inr: [149, 3500]
+    mrp_tolerance_pct: 15
+
+  lakme:
+    display_name: "Lakmé"
+    category: beauty
+    subcategory: makeup
+    official_url: "https://www.lakmeindia.com"
+    search_path: "/search?q={query}"
+    scraper_class: "LakmeScraper"
+    price_range_inr: [99, 2000]
+    mrp_tolerance_pct: 15
+
+  mamaearth:
+    display_name: "Mamaearth"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://mamaearth.in"
+    search_path: "/search?q={query}"
+    scraper_class: "MamaearthScraper"
+    price_range_inr: [149, 1500]
+    mrp_tolerance_pct: 20
+
+  the_ordinary:
+    display_name: "The Ordinary"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://theordinary.com/en-in"
+    search_path: "/catalogsearch/result/?q={query}"
+    scraper_class: "TheOrdinaryScraper"
+    price_range_inr: [400, 2500]
+    mrp_tolerance_pct: 10
+
+  ponds:
+    display_name: "Pond's"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://www.ponds.in"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [79, 800]
+    mrp_tolerance_pct: 15
+
+  nivea:
+    display_name: "Nivea"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://www.nivea.in"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [99, 1200]
+    mrp_tolerance_pct: 15
+
+  dove:
+    display_name: "Dove"
+    category: beauty
+    subcategory: bath_body
+    official_url: "https://www.dove.com/in"
+    search_path: "/search.html?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [99, 900]
+    mrp_tolerance_pct: 15
+
+  the_derma_co:
+    display_name: "The Derma Co"
+    category: beauty
+    subcategory: skincare
+    official_url: "https://thedermaco.com"
+    search_path: "/search?q={query}"
+    scraper_class: "DermaCoScraper"
+    price_range_inr: [199, 1500]
+    mrp_tolerance_pct: 20
+    aliases: ["derma co", "thedermaco"]
+
+  # ── Sports & Footwear ───────────────────────────────────────────────────
+  puma:
+    display_name: "Puma"
+    category: sports
+    subcategory: athletic_wear
+    also_categories: [footwear, clothing]
+    official_url: "https://in.puma.com"
+    search_path: "/in/en/search?q={query}"
+    scraper_class: "PumaScraper"
+    price_range_inr: [499, 15000]
+    mrp_tolerance_pct: 25
+
+  adidas:
+    display_name: "Adidas"
+    category: sports
+    subcategory: athletic_wear
+    also_categories: [footwear, clothing]
+    official_url: "https://www.adidas.co.in"
+    search_path: "/search?q={query}"
+    scraper_class: "AdidasScraper"
+    price_range_inr: [599, 18000]
+    mrp_tolerance_pct: 25
+
+  nike:
+    display_name: "Nike"
+    category: sports
+    subcategory: athletic_wear
+    also_categories: [footwear, clothing]
+    official_url: "https://www.nike.com/in"
+    search_path: "/search?q={query}"
+    scraper_class: "NikeScraper"
+    price_range_inr: [999, 20000]
+    mrp_tolerance_pct: 25
+
+  reebok:
+    display_name: "Reebok"
+    category: sports
+    subcategory: athletic_wear
+    also_categories: [footwear, clothing]
+    official_url: "https://www.reebok.in"
+    search_path: "/search?q={query}"
+    scraper_class: "ReebokScraper"
+    price_range_inr: [999, 12000]
+    mrp_tolerance_pct: 25
+
+  skechers:
+    display_name: "Skechers"
+    category: footwear
+    subcategory: sneakers
+    also_categories: [sports]
+    official_url: "https://www.skechers.in"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [1999, 12000]
+    mrp_tolerance_pct: 25
+
+  # ── Outdoor ─────────────────────────────────────────────────────────────
+  wildcraft:
+    display_name: "Wildcraft"
+    category: outdoor
+    subcategory: backpacks
+    also_categories: [clothing, accessories]
+    official_url: "https://wildcraft.com"
+    search_path: "/search?q={query}"
+    scraper_class: "WildcraftScraper"
+    price_range_inr: [299, 8000]
+    mrp_tolerance_pct: 20
+
+  woodland:
+    display_name: "Woodland"
+    category: outdoor
+    subcategory: outdoor_apparel
+    also_categories: [footwear, accessories]
+    official_url: "https://www.woodlandworldwide.com"
+    search_path: "/search?q={query}"
+    scraper_class: "WoodlandScraper"
+    price_range_inr: [999, 12000]
+    mrp_tolerance_pct: 25
+
+  # ── Electronics & Audio ─────────────────────────────────────────────────
+  boat:
+    display_name: "boAt"
+    category: electronics
+    subcategory: audio
+    official_url: "https://www.boat-lifestyle.com"
+    search_path: "/search?q={query}"
+    scraper_class: "BoatScraper"
+    price_range_inr: [299, 25000]
+    mrp_tolerance_pct: 20
+
+  noise:
+    display_name: "Noise"
+    category: electronics
+    subcategory: wearables
+    also_categories: [accessories]
+    official_url: "https://www.gonoise.com"
+    search_path: "/search?q={query}"
+    scraper_class: "NoiseScraper"
+    price_range_inr: [999, 15000]
+    mrp_tolerance_pct: 20
+
+  fire_boltt:
+    display_name: "Fire-Boltt"
+    category: electronics
+    subcategory: wearables
+    official_url: "https://www.fireboltt.com"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [999, 12000]
+    mrp_tolerance_pct: 20
+
+  # ── Fashion (clothing-focused brands) ───────────────────────────────────
+  levis:
+    display_name: "Levi's"
+    category: clothing
+    subcategory: bottoms
+    official_url: "https://www.levi.in"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [999, 8000]
+    mrp_tolerance_pct: 25
+
+  us_polo:
+    display_name: "U.S. Polo Assn."
+    category: clothing
+    subcategory: tops
+    also_categories: [accessories, footwear]
+    official_url: "https://www.uspoloassn.in"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [799, 6000]
+    mrp_tolerance_pct: 25
+
+  allen_solly:
+    display_name: "Allen Solly"
+    category: clothing
+    subcategory: tops
+    official_url: "https://www.allensolly.com"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [699, 5000]
+    mrp_tolerance_pct: 25
+
+  fabindia:
+    display_name: "Fabindia"
+    category: clothing
+    subcategory: ethnic
+    also_categories: [accessories]
+    official_url: "https://www.fabindia.com"
+    search_path: "/search?q={query}"
+    scraper_class: "GenericBrandScraper"
+    price_range_inr: [499, 15000]
+    mrp_tolerance_pct: 20
